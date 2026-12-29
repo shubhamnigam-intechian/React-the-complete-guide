@@ -1,0 +1,15 @@
+.footer {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid var(--border);
+}
+
+.footer h1 {
+  font-size: 20px;
+  letter-spacing: normal;
+  margin: 0;
+}
+.footer{
+    background-color: lightcyan;
+}
+

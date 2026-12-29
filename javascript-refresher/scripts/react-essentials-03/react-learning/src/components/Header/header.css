@@ -1,5 +1,11 @@
+*{
+  padding: 5px;
+}
 .menu {
   display: flex;
   justify-content: center;
   gap: 24px;
+}
+.menu{
+  background-color: lightgray;
 }

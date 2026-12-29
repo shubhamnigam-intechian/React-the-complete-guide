@@ -1,4 +1,5 @@
-import Header from './components/header.jsx'
+import Header from './components/Header/header.jsx'
+import Footer from './components/Footer/Footer.jsx'
 import CoreComponent from './components/core-components.jsx'
 import './App.css'
 import { CORE_CONCEPT } from './components/data.js'
@@ -13,7 +14,7 @@ function App() {
       <Header />
       <section id="center">
         <div>
-          <h1>Get started</h1>
+          <h4>Get started</h4>
           {/* <p> {reactDescription[genRandomInt(2)]} React concepts you will need for almost any app you are going to build !</p> */}
           <p> {reactDescription.join(' ')} React concepts you will need for almost any app you are going to build !</p>
           <ul>
@@ -33,6 +34,7 @@ function App() {
           
         </div>
       </section>
+      <Footer/>
     </>
   )
 }
