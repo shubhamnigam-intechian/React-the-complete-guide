@@ -1,0 +1,8 @@
+footer {
+  margin-top: auto;
+}
+
+header,
+footer {
+  border: 1px solid #a855f7;
+}
